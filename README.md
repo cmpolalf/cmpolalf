@@ -1,39 +1,41 @@
 # Carlos Manuel Polo Alfonso
 
-**Soporte IT júnior · Sistemas y redes · Ciberseguridad**
+**Técnico SMR · Soporte IT / Helpdesk júnior · Sistemas y redes**
 
-Vigo, España · Disponible para oportunidades en Vigo o en remoto.
+Vigo, España · Busco mi primera oportunidad en soporte IT, presencial en Vigo o en remoto desde España. Disponible tardes y fines de semana, compatible con mi formación.
 
-Estoy buscando mi primera oportunidad en soporte informático. Me interesa entender cómo funcionan los sistemas, diagnosticar incidencias y documentar soluciones que otra persona pueda reproducir. Aprendo construyendo herramientas propias y realizando prácticas en laboratorios controlados.
+[Portfolio técnico](https://carlosmpolalf.com/) · [LinkedIn](https://www.linkedin.com/in/carlosmpolalf/)
 
-[Portfolio técnico](https://carlosmpolalf.com) · [LinkedIn](https://www.linkedin.com/in/carlosmpolalf)
+Me gusta diagnosticar incidencias, aprender cómo funcionan los sistemas y documentar soluciones que otras personas puedan reproducir. Construyo herramientas propias con asistencia de IA, reviso sus resultados y practico en laboratorios controlados.
 
-## Proyecto destacado
+## Proyectos técnicos
 
 ### [Suite Herramientas Windows x64](https://github.com/cmpolalf/suite-herramientas-windows)
 
-Once utilidades de diagnóstico, auditoría y análisis forense para Windows, desarrolladas en C# con WinForms, acompañadas de un lanzador, documentación desde cero y muestras sintéticas.
+Once utilidades portátiles en C# y WinForms para inventario, diagnóstico, redes, auditoría USB, actividad de Windows y análisis de eventos. Incluye un lanzador, documentación y ejemplos sintéticos.
 
-- **Soporte IT:** inventario de software, actividad de Windows y visor de eventos.
-- **Redes y seguridad:** conexiones, puertos, tráfico, protocolos y auditoría USB.
-- **Análisis forense:** Caja Negra de Windows, con línea temporal, correlación de eventos y verificación SHA-256.
+La versión inicial se compiló para x64 y superó 61 pruebas automáticas. Se verificaron el arranque del lanzador y una demostración offline de Caja Negra de Windows.
 
-La versión inicial se compiló para x64 y superó 61 pruebas automáticas. El lanzador y una demostración offline de Caja Negra fueron verificados.
+[Descargar v1.0.0 y consultar las sumas SHA-256](https://github.com/cmpolalf/suite-herramientas-windows/releases/tag/v1.0.0)
 
-[Ver código y documentación](https://github.com/cmpolalf/suite-herramientas-windows) · [Descargar v1.0.0](https://github.com/cmpolalf/suite-herramientas-windows/releases/tag/v1.0.0)
+| Proyecto | Qué encontrarás |
+| --- | --- |
+| [Laboratorio Debian y hardening](https://github.com/cmpolalf/lab-debian-hardening) | Administración Linux, SSH, UFW, DNS, monitorización y auditoría Lynis. Registro histórico de hardening de 65 a 79; la comprobación actual está pendiente. |
+| [Active Directory y Kerberos](https://github.com/cmpolalf/lab-ad-kerberos-playbook) | Práctica previa de Kerberoasting, análisis del evento 4769 con datos sintéticos y playbook para montar un nuevo laboratorio. Montaje pendiente. |
+| [Guías IT en castellano](https://github.com/cmpolalf/guias-it-es) | 15 guías de diagnóstico, redes, auditoría y mantenimiento, revisadas documentalmente. |
+| [Segundo cerebro multi-IA](https://github.com/cmpolalf/plantilla-segundo-cerebro-ia) | Vault PARA de ejemplo en Obsidian, con protocolo compartido, registro de avances e instrucciones para Codex, Claude Code y Gemini CLI. |
 
-## Áreas de interés y aprendizaje
+## Competencias que practico
 
-| Área | Enfoque |
-|---|---|
-| Soporte IT | Diagnóstico de Windows, inventario, resolución de incidencias y documentación. |
-| Sistemas y redes | Windows, Debian, TCP/IP, SSH y configuración de servicios de laboratorio. |
-| Ciberseguridad | Análisis de eventos, hardening, fundamentos de Kerberos y forense en entornos autorizados. |
-| Automatización | C#, PowerShell y scripts para tareas de soporte. |
-| Documentación | Guías en castellano, procedimientos reproducibles y evidencias de las pruebas. |
+- **Soporte IT:** diagnóstico de Windows, inventario, resolución de incidencias, asistencia a usuarios y documentación.
+- **Sistemas y redes:** Windows, Debian, TCP/IP, DNS, SSH y configuración de servicios de laboratorio.
+- **Automatización:** herramientas y scripts para tareas de soporte.
+- **Ciberseguridad defensiva:** análisis de eventos, hardening, fundamentos de Kerberos y análisis forense en entornos autorizados.
 
-Actualmente sigo formándome en inteligencia artificial y seguridad informática (IFCT0109). Los proyectos de este perfil describen herramientas propias, prácticas y laboratorios de aprendizaje.
+## Formación y contacto
 
-## Contacto
+Técnico en Sistemas Microinformáticos y Redes. Continúo mi formación en seguridad informática (IFCT0109) e inteligencia artificial.
 
-Estoy abierto a oportunidades de soporte IT júnior, helpdesk y sistemas, tanto en Vigo como en remoto. Puedes conocer mi trayectoria y contactar conmigo a través de mi [portfolio](https://carlosmpolalf.com) o [LinkedIn](https://www.linkedin.com/in/carlosmpolalf).
+Mis proyectos se enmarcan en el aprendizaje personal, prácticas autorizadas y desarrollo de herramientas. Documento el estado de cada prueba y las comprobaciones pendientes.
+
+Si buscas un perfil de soporte IT júnior que quiera aprender los procedimientos de tu equipo, atender incidencias y documentar lo comprobado, puedes contactar conmigo a través de [LinkedIn](https://www.linkedin.com/in/carlosmpolalf/) o consultar mi [portfolio](https://carlosmpolalf.com/).
