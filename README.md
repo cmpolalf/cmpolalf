@@ -27,4 +27,6 @@ Once utilidades portátiles en C# para diagnóstico y auditoría de Windows, des
 
 Técnico en Sistemas Microinformáticos y Redes. Actualmente, seguridad informática (IFCT0109) e inteligencia artificial.
 
+Credencial práctica: [Microsoft Applied Skills: Administración de Active Directory Domain Services](https://carlosmpolalf.com/competencias#certificaciones) (diciembre de 2026).
+
 Certificados de introducción: Cisco Networking Academy (ciberseguridad, sistemas operativos y soporte IT), IBM SkillsBuild (ciberseguridad), Fortinet (NSE 1 y fundamentos de cloud), TryHackMe (Pre Security) y OPSWAT (infraestructuras críticas).
