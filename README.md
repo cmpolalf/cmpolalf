@@ -14,9 +14,9 @@ Me gusta diagnosticar incidencias, aprender cómo funcionan los sistemas y docum
 
 Once utilidades portátiles en C# y WinForms para inventario, diagnóstico, redes, auditoría USB, actividad de Windows y análisis de eventos. Incluye un lanzador, documentación y ejemplos sintéticos.
 
-La versión inicial se compiló para x64 y superó 61 pruebas automáticas. Se verificaron el arranque del lanzador y una demostración offline de Caja Negra de Windows.
+La versión 1.0.1 se compiló para x64 y superó 61 pruebas automáticas. Se verificó el arranque del lanzador. La demostración offline de Caja Negra de Windows se verificó con la versión inicial.
 
-[Descargar v1.0.0 y consultar las sumas SHA-256](https://github.com/cmpolalf/suite-herramientas-windows/releases/tag/v1.0.0)
+[Descargar v1.0.1 y consultar las sumas SHA-256](https://github.com/cmpolalf/suite-herramientas-windows/releases/tag/v1.0.1)
 
 | Proyecto | Qué encontrarás |
 | --- | --- |
