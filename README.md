@@ -25,7 +25,7 @@ Once utilidades portátiles en C# para diagnóstico y auditoría de Windows, des
 
 ## Formación
 
-Técnico en Sistemas Microinformáticos y Redes. Actualmente, seguridad informática (IFCT0109) e inteligencia artificial.
+Técnico en Sistemas Microinformáticos y Redes. Máster en Ciberseguridad (finalizado, pendiente de calificación). Actualmente, seguridad informática (IFCT0109) e inteligencia artificial.
 
 Credencial práctica: [Microsoft Applied Skills: Administración de Active Directory Domain Services](https://carlosmpolalf.com/competencias#certificaciones) (diciembre de 2026).
 
