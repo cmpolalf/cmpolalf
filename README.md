@@ -26,3 +26,5 @@ Once utilidades portátiles en C# para diagnóstico y auditoría de Windows, des
 ## Formación
 
 Técnico en Sistemas Microinformáticos y Redes. Actualmente, seguridad informática (IFCT0109) e inteligencia artificial.
+
+Certificados de introducción: Cisco Networking Academy (ciberseguridad, sistemas operativos y soporte IT), IBM SkillsBuild (ciberseguridad), Fortinet (NSE 1 y fundamentos de cloud), TryHackMe (Pre Security) y OPSWAT (infraestructuras críticas).
